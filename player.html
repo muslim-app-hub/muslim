@@ -1,0 +1,6 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="strict-origin-when-cross-origin"><style>html,body,iframe{margin:0;width:100%;height:100%;border:0;background:#000}</style></head><body><script>
+var v=(location.search.match(/[?&]v=([A-Za-z0-9_-]{11})/)||[])[1];
+var l=(location.search.match(/[?&]l=([A-Za-z0-9_-]{10,40})/)||[])[1];
+if(l){var g=document.createElement('iframe');g.src='https://www.youtube.com/embed/videoseries?list='+l+'&playsinline=1&rel=0&origin='+encodeURIComponent(location.origin);g.allow='autoplay; encrypted-media; fullscreen';g.allowFullscreen=true;document.body.appendChild(g);}
+if(v){var f=document.createElement('iframe');f.src='https://www.youtube.com/embed/'+v+'?playsinline=1&rel=0&origin='+encodeURIComponent(location.origin);f.allow='autoplay; encrypted-media; fullscreen';f.allowFullscreen=true;document.body.appendChild(f);}
+</script></body></html>
